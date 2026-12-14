@@ -6,7 +6,8 @@ A portrait, mobile-first learning site with every slide from the Playwright + Ty
 - 27 sections, 323 pages, 80 quizzes with explanations
 - Last page remembered (Continue button), manual bookmarks (star), optional auto-resume
 - Progress bar for every chapter plus overall progress
-- Swipe or arrow keys to turn pages; works on phone and desktop; light and dark mode
+- Portrait layout with no sideways scrolling: code wraps and tables are shown as cards
+- Swipe (clear sideways gesture) or arrow keys to turn pages; works on phone and desktop; light and dark mode
 
 ## Deploy on GitHub Pages
 1. Create a new public repository on GitHub.
